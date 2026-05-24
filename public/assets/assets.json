@@ -1,0 +1,148 @@
+{
+  "project": "WolfcrossBox EC",
+  "assets": [
+    {
+      "id": "logo-wolf",
+      "file": "logo-wolf.jpeg",
+      "type": "logo",
+      "description": "Logo oficial de WolfcrossBox EC proporcionado por el cliente",
+      "source": "client",
+      "used_in": ["Header", "Footer", "Profile"]
+    },
+    {
+      "id": "hero-bg",
+      "file": "hero-bg.jpg",
+      "type": "image",
+      "description": "Box de crosstraining vacio con equipamiento completo, iluminacion industrial",
+      "source": "generated",
+      "dimensions": "16:9",
+      "used_in": ["HeroSection"]
+    },
+    {
+      "id": "texture-dark",
+      "file": "texture-dark.jpg",
+      "type": "texture",
+      "description": "Textura de concreto oscuro para fondo de seccion de frase motivacional",
+      "source": "generated",
+      "dimensions": "16:9",
+      "used_in": ["QuoteSection"]
+    },
+    {
+      "id": "entrenador-1",
+      "file": "entrenador-1.jpg",
+      "type": "portrait",
+      "description": "Coach masculino latino, 30 anos, estilo editorial deportivo",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["TrainersSection"]
+    },
+    {
+      "id": "entrenador-2",
+      "file": "entrenador-2.jpg",
+      "type": "portrait",
+      "description": "Coach femenina latina, 28 anos, deportiva",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["TrainersSection"]
+    },
+    {
+      "id": "entrenador-3",
+      "file": "entrenador-3.jpg",
+      "type": "portrait",
+      "description": "Coach masculino con tatuajes, 35 anos, intenso",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["TrainersSection"]
+    },
+    {
+      "id": "entrenador-4",
+      "file": "entrenador-4.jpg",
+      "type": "portrait",
+      "description": "Coach femenina definida, 32 anos, sonrisa segura",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["TrainersSection"]
+    },
+    {
+      "id": "wod-1",
+      "file": "wod-1.jpg",
+      "type": "photo",
+      "description": "Grupo haciendo WOD con barras, iluminacion industrial",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["GallerySection", "TrainersSection", "TrialClassSection"]
+    },
+    {
+      "id": "wod-2",
+      "file": "wod-2.jpg",
+      "type": "photo",
+      "description": "Close-up manos en barra con cinta, textura metal",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["GallerySection", "TrainersSection"]
+    },
+    {
+      "id": "wod-3",
+      "file": "wod-3.jpg",
+      "type": "photo",
+      "description": "Atleta saltando plyo box, captura en movimiento",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["GallerySection"]
+    },
+    {
+      "id": "oly-1",
+      "file": "oly-1.jpg",
+      "type": "photo",
+      "description": "Clean and jerk, posicion de hombros, iluminacion dramatica",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["GallerySection"]
+    },
+    {
+      "id": "oly-2",
+      "file": "oly-2.jpg",
+      "type": "photo",
+      "description": "Mujer en squat snatch, angulo bajo",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["GallerySection"]
+    },
+    {
+      "id": "gymnastics-1",
+      "file": "gymnastics-1.jpg",
+      "type": "photo",
+      "description": "Muscle-up en anillas, brazos extendidos",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["GallerySection"]
+    },
+    {
+      "id": "community-1",
+      "file": "community-1.jpg",
+      "type": "photo",
+      "description": "Grupo descansando post-WOD, camaraderia",
+      "source": "generated",
+      "dimensions": "16:9",
+      "used_in": ["CommunitySection"]
+    },
+    {
+      "id": "community-2",
+      "file": "community-2.jpg",
+      "type": "photo",
+      "description": "Vista aerea de clase grupal, coach al frente",
+      "source": "generated",
+      "dimensions": "16:9",
+      "used_in": ["CommunitySection"]
+    },
+    {
+      "id": "community-3",
+      "file": "community-3.jpg",
+      "type": "photo",
+      "description": "Dos atletas high-five, celebracion post-entrenamiento",
+      "source": "generated",
+      "dimensions": "3:4",
+      "used_in": ["CommunitySection"]
+    }
+  ]
+}

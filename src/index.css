@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 96%;
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 96%;
+    /* Gradiente del logo: azul (#4a3aff) -> morado (#8b3dff) -> magenta (#e6399a) -> naranja (#ff6b00) */
+    --primary: 24 100% 50%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 63%;
+    --accent: 262 100% 62%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 16%;
+    --input: 0 0% 16%;
+    --ring: 24 100% 50%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 4%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter Variable', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Scrollbar custom con colores del logo */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #4a3aff, #8b3dff 40%, #ff6b00);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #5a4aff, #9b4dff 40%, #ff7b10);
+  }
+
+  /* Firefox scrollbar */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #8b3dff #0a0a0a;
+  }
+}
+
+@layer components {
+  .font-accent {
+    font-family: 'Bebas Neue', sans-serif;
+  }
+
+  .font-mono-data {
+    font-family: 'JetBrains Mono Variable', monospace;
+  }
+
+  .text-gradient-primary {
+    /* Gradiente azul -> morado -> magenta -> naranja (del logo WolfCrossBox) */
+    background: linear-gradient(135deg, #4a3aff, #8b3dff 30%, #e6399a 60%, #ff6b00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-logo {
+    background: linear-gradient(135deg, #4a3aff, #8b3dff 30%, #e6399a 60%, #ff6b00 100%);
+  }
+
+  .perspective-grid {
+    perspective: 1500px;
+    transform-style: preserve-3d;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
